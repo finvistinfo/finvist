@@ -12,7 +12,7 @@ const FINVIST_CONFIG = {
 
     social: {
         twitter: "https://x.com/FinVist",
-        instagram: "https://www.instagram.com/finvi_st?igsi=MXNnMnNsc3V4MDNnMw=="
+        instagram: "https://www.instagram.com/finvist.info?igsi=MXNnMnNsc3V4MDNnMw=="
     }
 };
 
